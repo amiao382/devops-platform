@@ -130,6 +130,8 @@ jobs:
         with:
           context: app
           target: runtime
+          pull: true
+          no-cache-filters: runtime
           load: true
           tags: shortener:scan
           cache-from: type=gha
@@ -174,6 +176,8 @@ jobs:
         with:
           context: app
           target: runtime
+          pull: true
+          no-cache-filters: runtime
           push: true
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
